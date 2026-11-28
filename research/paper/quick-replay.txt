@@ -1,0 +1,12 @@
+4 sites; 6 edges; {3: 4} supporting faces; 24 flags; metric (8, 8, 8) ; symmetry order 24
+12 sites; 18 edges; {3: 4, 6: 4} supporting faces; 72 flags; metric (8, 6, 6) ; symmetry order 24
+24 sites; 36 edges; {4: 6, 6: 8} supporting faces; 144 flags; metric (7, 6, 6) ; symmetry order 48
+Star search: 820 states, 35 framed outputs, 6 classes
+Framed counts by cap pattern: [1, 8, 12, 4, 8, 2]
+case 0: 3053 classes, 104 chiral; digest verified
+case 1: 3744 classes, 144 chiral; digest verified
+case 2: 3443 classes, 122 chiral; digest verified
+case 3: 0 classes, 0 chiral; digest verified
+case 4: 1 classes, 0 chiral; digest verified
+case 5: 1 classes, 0 chiral; digest verified
+Verified 10,242 witness classes and 370 orientation splittings.

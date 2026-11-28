@@ -1,0 +1,479 @@
+Continuation from an initially empty object directory. Verified and retained 64 successful prerequisite builds after a child process was killed.
+Links 
+LinkData 'Census.Links.sphere0' does not depend on any axioms
+'Census.Links.supporting0' does not depend on any axioms
+'Census.Links.counts0' does not depend on any axioms
+'Census.Links.closed0' does not depend on any axioms
+Finite 
+Tables 
+FullLink 'Census.count0' depends on axioms: [propext]
+'Census.count1' depends on axioms: [propext]
+'Census.count2' depends on axioms: [propext]
+'Census.count3' depends on axioms: [propext]
+'Census.count4' depends on axioms: [propext]
+'Census.count5' depends on axioms: [propext]
+'Census.oneCapEndpointSet' depends on axioms: [propext]
+'Census.selectionExhaustive' depends on axioms: [propext, Quot.sound]
+Opposite1 'Census.oppositeSubgroup1' depends on axioms: [propext]
+Opposite2 'Census.oppositeSubgroup2' depends on axioms: [propext]
+Opposite3 'Census.oppositeSubgroup3' depends on axioms: [propext]
+Rup 
+Fixture 'Census.Fixture.blocked_fixture_unsat' depends on axioms: [propext, Quot.sound]
+ArchiveCore 
+ArchiveFacts 'Census.Archive.Facts.join' depends on axioms: [propext, Quot.sound]
+RuntimeData 
+Geometry 'Census.Geometry.maps_then' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Geometry.model_site_counts' does not depend on any axioms
+SolidMetric 'Census.Geometry.integerSiteCheck' depends on axioms: [propext]
+'Census.Geometry.edge_iff_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+RootOrbits 'Census.Geometry.geometricRootOrbitEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+Observations 'Census.Observer.remarking' depends on axioms: [propext, Classical.choice, Quot.sound]
+Covering 'Census.Geometry.developmentHomeomorph' depends on axioms: [propext, Classical.choice, Quot.sound]
+UniformBalls 'Census.UniformBalls.uniqueCenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+UniformCovering 'Census.UniformBalls.isCoveringMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+CompactDevelopment 'Census.uniformOfCompactRepresentatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.developCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cocompact 'Census.Geometry.rootStarHitsEveryOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Geometry.compactFundamentalStar' depends on axioms: [propext, Classical.choice, Quot.sound]
+AmbientCompact 'Census.Geometry.fullSymmetryCocompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Geometry.Motion.continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Geometry.compactOrbitRepresentatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+SiteFan 
+FanAdapter 
+SiteChart 'Census.SiteFan.Data.seamGallery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.SiteFan.Data.kleinChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+Projective 'Census.Projective.Placement.motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ProjectiveHull 'Census.Projective.image_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+SiteSolids 
+ActualStar 'Census.SiteSolids.actualStar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.SiteSolids.radial_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+SiteEdgeMetric 'Census.SiteSolids.metricRays' depends on axioms: [propext, Classical.choice, Quot.sound]
+BranchDevelopment 'Census.Development.evenly_of_sections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Development.covering_of_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+CompactBranches 'Census.Development.uniformBranches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Development.compactHomeomorph' depends on axioms: [propext, Classical.choice, Quot.sound]
+NegativeSearch 'Census.noSolutions_of_rejects' depends on axioms: [propext, Classical.choice, Quot.sound]
+FaceReality 'Census.SiteSolids.completeFace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.SiteSolids.fullStar' depends on axioms: [propext, Classical.choice, Quot.sound]
+KleinDevelopment 'Census.Geometry.kleinCovering' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Geometry.globalKlein' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Geometry.globalKlein_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+WaterLattice 'Census.Waterman.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Waterman.cost_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+WaterWindow 'Census.Waterman.descending' depends on axioms: [propext, Classical.choice, Quot.sound]
+WaterRegions 'Census.Waterman.regionCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Waterman.localFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Waterman.rootWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+PieceGluing 'Census.PieceGluing.chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+WaterMosaic 'Census.Waterman.mosaicGlobal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Waterman.mosaicChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Waterman.mosaicHypotheses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Waterman.mosaicCovering' depends on axioms: [propext, Classical.choice, Quot.sound]
+Register.G0_0 'Census.Archive.okG0_0' depends on axioms: [propext, Quot.sound]
+Register.G0_1 'Census.Archive.okG0_1' depends on axioms: [propext, Quot.sound]
+Register.G0_2 'Census.Archive.okG0_2' depends on axioms: [propext, Quot.sound]
+Register.G0_5 'Census.Archive.okG0_5' depends on axioms: [propext, Quot.sound]
+Register.G1_0 'Census.Archive.okG1_0' depends on axioms: [propext, Quot.sound]
+Register.G1_1 'Census.Archive.okG1_1' depends on axioms: [propext, Quot.sound]
+Register.G1_2 'Census.Archive.okG1_2' depends on axioms: [propext, Quot.sound]
+Register.G1_3 'Census.Archive.okG1_3' depends on axioms: [propext, Quot.sound]
+Register.G1_4 'Census.Archive.okG1_4' depends on axioms: [propext, Quot.sound]
+Register.G2_0 'Census.Archive.okG2_0' depends on axioms: [propext, Quot.sound]
+Register.G2_1 'Census.Archive.okG2_1' depends on axioms: [propext, Quot.sound]
+Register.G2_2 'Census.Archive.okG2_2' depends on axioms: [propext, Quot.sound]
+Register.G2_5 'Census.Archive.okG2_5' depends on axioms: [propext, Quot.sound]
+Register.G4_0 'Census.Archive.okG4_0' depends on axioms: [propext, Quot.sound]
+Register.G5_0 'Census.Archive.okG5_0' depends on axioms: [propext, Quot.sound]
+FanCases.Case0 'Census.SiteFan.cert0' depends on axioms: [propext]
+FanCases.Case1 'Census.SiteFan.cert1' depends on axioms: [propext]
+FanCases.Case2 'Census.SiteFan.cert2' depends on axioms: [propext]
+FanCases.Case3 'Census.SiteFan.cert3' depends on axioms: [propext]
+FanCases.Case4 'Census.SiteFan.cert4' depends on axioms: [propext]
+FanCases.Case5 'Census.SiteFan.cert5' depends on axioms: [propext]
+SolidCases.Case0 'Census.SiteSolids.edges0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.SiteSolids.local0' depends on axioms: [propext, Classical.choice, Quot.sound]
+SolidCases.Case1 'Census.SiteSolids.edges1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.SiteSolids.local1' depends on axioms: [propext, Classical.choice, Quot.sound]
+SolidCases.Case2 'Census.SiteSolids.edges2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.SiteSolids.local2' depends on axioms: [propext, Classical.choice, Quot.sound]
+SolidCases.Case3 'Census.SiteSolids.edges3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.SiteSolids.local3' depends on axioms: [propext, Classical.choice, Quot.sound]
+SolidCases.Case4 'Census.SiteSolids.edges4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.SiteSolids.local4' depends on axioms: [propext, Classical.choice, Quot.sound]
+SolidCases.Case5 'Census.SiteSolids.edges5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.SiteSolids.local5' depends on axioms: [propext, Classical.choice, Quot.sound]
+FaceCases.Data0 
+FaceCases.Data1 
+FaceCases.Data2 
+FaceCases.Data3 
+FaceCases.Data4 
+FaceCases.Data5 
+FaceCases.M0_0 
+FaceCases.M0_1 
+FaceCases.M0_2 
+FaceCases.M0_3 
+FaceCases.M0_4 
+FaceCases.M0_5 
+FaceCases.M0_6 
+FaceCases.M0_7 
+FaceCases.M1_0 
+FaceCases.M1_1 
+FaceCases.M1_2 
+FaceCases.M1_3 
+FaceCases.M1_4 
+FaceCases.M1_5 
+FaceCases.M1_6 
+FaceCases.M1_7 
+FaceCases.M2_0 
+FaceCases.M2_1 
+FaceCases.M2_2 
+FaceCases.M2_3 
+FaceCases.M2_4 
+FaceCases.M2_5 
+FaceCases.M2_6 
+FaceCases.M2_7 
+FaceCases.M3_0 
+FaceCases.M3_1 
+FaceCases.M3_2 
+FaceCases.M3_3 
+FaceCases.M3_4 
+FaceCases.M3_5 
+FaceCases.M3_6 
+FaceCases.M3_7 
+FaceCases.M4_0 
+FaceCases.M4_1 
+FaceCases.M4_2 
+FaceCases.M4_3 
+FaceCases.M4_4 
+FaceCases.M4_5 
+FaceCases.M4_6 
+FaceCases.M4_7 
+FaceCases.M5_0 
+FaceCases.M5_1 
+FaceCases.M5_2 
+FaceCases.M5_3 
+FaceCases.M5_4 
+FaceCases.M5_5 
+FaceCases.M5_6 
+FaceCases.M5_7 
+FaceCases.Case0 'Census.SiteSolids.faces0' depends on axioms: [propext, Classical.choice, Quot.sound]
+FaceCases.Case1 'Census.SiteSolids.faces1' depends on axioms: [propext, Classical.choice, Quot.sound]
+FaceCases.Case2 'Census.SiteSolids.faces2' depends on axioms: [propext, Classical.choice, Quot.sound]
+FaceCases.Case3 'Census.SiteSolids.faces3' depends on axioms: [propext, Classical.choice, Quot.sound]
+FaceCases.Case4 'Census.SiteSolids.faces4' depends on axioms: [propext, Classical.choice, Quot.sound]
+FaceCases.Case5 'Census.SiteSolids.faces5' depends on axioms: [propext, Classical.choice, Quot.sound]
+NegativeCases.G4P000 
+NegativeCases.G4P001 
+NegativeCases.G4P002 
+NegativeCases.G4P003 
+NegativeCases.G4P004 
+NegativeCases.G4P005 
+NegativeCases.G4P006 
+NegativeCases.G4P007 
+NegativeCases.G4P008 
+NegativeCases.G4P009 
+NegativeCases.G4P010 
+NegativeCases.G4P011 
+NegativeCases.G4P012 
+NegativeCases.G4P013 
+NegativeCases.G4P014 
+NegativeCases.G4P015 
+NegativeCases.G4P016 
+NegativeCases.G4P017 
+NegativeCases.G4P018 
+NegativeCases.G4P019 
+NegativeCases.G4P020 
+NegativeCases.G4P021 
+NegativeCases.G4P022 
+NegativeCases.G4P023 
+NegativeCases.G4P024 
+NegativeCases.G5P000 
+NegativeCases.G5P001 
+NegativeCases.G5P002 
+NegativeCases.G5P003 
+NegativeCases.G5P004 
+NegativeCases.G5P005 
+NegativeCases.G5P006 
+NegativeCases.G5P007 
+NegativeCases.G5P008 
+NegativeCases.G5P009 
+NegativeCases.G5P010 
+NegativeCases.G5P011 
+NegativeCases.G5P012 
+NegativeCases.G5P013 
+NegativeCases.G5P014 
+NegativeCases.G5P015 
+NegativeCases.G5P016 
+NegativeCases.G5P017 
+NegativeCases.G5P018 
+NegativeCases.G5P019 
+NegativeCases.G5P020 
+NegativeCases.G5P021 
+NegativeCases.G5P022 
+NegativeCases.G5P023 
+NegativeCases.G5P024 
+NegativeCases.G6P000 
+NegativeCases.G6P001 
+NegativeCases.G6P002 
+NegativeCases.G6P003 
+NegativeCases.G6P004 
+NegativeCases.G6P005 
+NegativeCases.G6P006 
+NegativeCases.G6P007 
+NegativeCases.G6P008 
+NegativeCases.G6P009 
+NegativeCases.G6P010 
+NegativeCases.G6P011 
+NegativeCases.G6P012 
+NegativeCases.G6P013 
+NegativeCases.G6P014 
+NegativeCases.G6P015 
+NegativeCases.G6P016 
+NegativeCases.G6P017 
+NegativeCases.G6P018 
+NegativeCases.G6P019 
+NegativeCases.G6P020 
+NegativeCases.G6P021 
+NegativeCases.G6P022 
+NegativeCases.G6P023 
+NegativeCases.G6P024 
+NegativeCases.G6P025 
+NegativeCases.G6P026 
+NegativeCases.G6P027 
+NegativeCases.G6P028 
+NegativeCases.G6P029 
+NegativeCases.G6P030 
+NegativeCases.G6P031 
+NegativeCases.G6P032 
+NegativeCases.G6P033 
+NegativeCases.G6P034 
+NegativeCases.G6P035 
+NegativeCases.G6P036 
+NegativeCases.G6P037 
+NegativeCases.G6P038 
+NegativeCases.G6P039 
+NegativeCases.G6P040 
+NegativeCases.G6P041 
+NegativeCases.G6P042 
+NegativeCases.G6P043 
+NegativeCases.G6P044 
+NegativeCases.G6P045 
+NegativeCases.G6P046 
+NegativeCases.G6P047 
+NegativeCases.G6P048 
+NegativeCases.G6P049 
+NegativeCases.Case4 'Census.oppositeSubgroup4' depends on axioms: [propext, Classical.choice, Quot.sound]
+NegativeCases.Case5 'Census.oppositeSubgroup5' depends on axioms: [propext, Classical.choice, Quot.sound]
+NegativeCases.Case6 'Census.oppositeSubgroup6' depends on axioms: [propext, Classical.choice, Quot.sound]
+WaterNearest 'Census.Waterman.SphereRow.nearest' depends on axioms: [propext, Classical.choice, Quot.sound]
+WaterCells 'Census.Waterman.checkedRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Waterman.placed_eq_nearest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Waterman.delaunayCell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Waterman.waterEndpoint' depends on axioms: [propext]
+WaterSubdivision 'Census.Waterman.flagInequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Waterman.subdivisionTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+WaterIsometries 'Census.Waterman.distanceToSite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Waterman.primalReflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Waterman.fixedCell' depends on axioms: [propext, Classical.choice, Quot.sound]
+WaterCover 'Census.Waterman.rootSector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Waterman.orbitCovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Waterman.orbitDelaunay' depends on axioms: [propext, Classical.choice, Quot.sound]
+WaterFaces 'Census.Waterman.orbitFace' depends on axioms: [propext, Classical.choice, Quot.sound]
+WaterGluing 'Census.Waterman.boundedCellCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Waterman.primalHypotheses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Waterman.primalGlobal' depends on axioms: [propext, Classical.choice, Quot.sound]
+WaterRegister 'Census.Waterman.flagTables' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Waterman.flagCounts' depends on axioms: [propext]
+'Census.Waterman.latticeTransitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Waterman.physicalEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+SolidDiameters 'Census.Geometry.modelDiameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Geometry.intrinsicCorners' depends on axioms: [propext, Classical.choice, Quot.sound]
+WaterInventory 'Census.Waterman.rootCells' depends on axioms: [propext, Classical.choice, Quot.sound]
+WaterTiling 'Census.Waterman.rootInventory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Waterman.watermanEligible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Waterman.locatedIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+WaterAxes 'Census.Waterman.axisSymmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+WaterFlagOrbits 'Census.Waterman.physicalState' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Waterman.geometricFlagIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Waterman.physicalFlagsAtRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Waterman.physicalMarks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Waterman.markedRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Waterman.flagCongruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+WaterObstruction 'Census.Waterman.FourCap.fourCapPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Waterman.otherLinksExcluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+RegisterTotals 'Census.Archive.registeredSize' depends on axioms: [propext, Quot.sound]
+'Census.Archive.registeredParity' depends on axioms: [propext, Quot.sound]
+'Census.Archive.recordsLength' depends on axioms: [propext, Quot.sound]
+Correspondence 'Census.Geometry.census_of_encoder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Matched ResidueFanTables.lean: [24, 8, 24, 24, 24, 8, 24, 24]
+Matched FourCapPrimalData.lean
+Matched FourCapPrimalFlags.lean
+Matched FourCapPrimalWeights.lean
+Matched FourCapChamberCover.lean
+Matched FourCapPrimalEndData.lean
+Matched FourCapPrimalFlagChecks0.lean
+Matched FourCapPrimalFlagChecks1.lean
+Matched FourCapPrimalFlagChecks2.lean
+Matched FourCapPrimalFlagChecks3.lean
+Matched FourCapPrimalFlagChecks4.lean
+Matched FourCapPrimalFlagChecks5.lean
+Matched FourCapPrimalFlagChecks6.lean
+ChamberQuotient 'Census.ChamberDevelopment.Atlas.hausdorff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ChamberDevelopment 'Census.ChamberDevelopment.Atlas.global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.ChamberDevelopment.Atlas.fundamental' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.ChamberDevelopment.Atlas.locallyFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+ChamberNearest 'Census.ChamberNearest.Data.nearestSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+ChamberNearestKlein 'Census.ChamberNearest.Klein.compactCoshSublevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.ChamberNearest.Klein.properMarked' depends on axioms: [propext, Classical.choice, Quot.sound]
+ChamberNearestAtlas 'Census.ChamberDevelopment.Atlas.imageNearest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.ChamberDevelopment.Atlas.nearestOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourCapChamber 'Census.FourCap.corner_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.wall_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.active_subset_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.compact_chamber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.preconnected_chamber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.mirrorPlacement_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.wallFix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.energy_decreases' depends on axioms: [propext, Classical.choice, Quot.sound]
+ChamberNearestFourCap 'Census.FourCap.coshSq_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.nearestData' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidueFan 'Census.ResidueFan.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.ResidueFan.wallDescent' depends on axioms: [propext, Classical.choice, Quot.sound]
+MirrorAtlas 'Census.MirrorDevelopment.System.localData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.MirrorDevelopment.System.joins' depends on axioms: [propext, Classical.choice, Quot.sound]
+ChamberNearestSystem 'Census.MirrorDevelopment.System.centerFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.MirrorDevelopment.System.imageHull' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourCapPrimalOrbit 'Census.PrimalOrbit.orbit_eq_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+ChamberNearestWords 'Census.ChamberNearest.Data.atOrbit_eq_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+ChamberProper 'Census.ChamberDevelopment.Atlas.finiteTranslates' depends on axioms: [propext, Classical.choice, Quot.sound]
+DelaunayIntersection 'Census.Delaunay.Sphere.site_mem_tile_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Delaunay.Sphere.intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Delaunay.Sphere.sharedVertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Delaunay.Sphere.faceOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+DelaunaySpans 'Census.Delaunay.Sphere.modelSpans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.Delaunay.Sphere.placementSpans' depends on axioms: [propext, Classical.choice, Quot.sound]
+EndpointContinuation 'Census.EndpointContinuation.System.same_state' depends on axioms: [propext, Quot.sound]
+'Census.EndpointContinuation.System.reindex_rank' depends on axioms: [propext, Quot.sound]
+'Census.EndpointContinuation.System.finiteRepresentatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+EndpointRegister 'Census.EndpointRegister.supplied_fixed' depends on axioms: [propext]
+'Census.EndpointRegister.of_valid' depends on axioms: [propext, Quot.sound]
+'Census.EndpointRegister.Accepted.commute02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.EndpointRegister.Accepted.commute03' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.EndpointRegister.Accepted.commute13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.EndpointRegister.Accepted.polygon_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.EndpointRegister.Accepted.withShifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+PanelQuotient 'Census.PanelDevelopment.Panels.closedQuotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.PanelDevelopment.Panels.hausdorff' depends on axioms: [propext, Classical.choice, Quot.sound]
+FlagAssembly 'Census.FlagDevelopment.Models.moveContact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FlagDevelopment.Models.traceSound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FlagWindows 'Census.FlagDevelopment.Models.Window.exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FlagDevelopment.Models.panels' depends on axioms: [propext, Classical.choice, Quot.sound]
+PanelDevelopment 'Census.PanelDevelopment.Panels.localDevelop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.PanelDevelopment.Panels.preconnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+PanelSymmetry 'Census.PanelDevelopment.Panels.locallyFiniteOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.PanelDevelopment.Panels.compactReps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.PanelDevelopment.Panels.global' depends on axioms: [propext, Classical.choice, Quot.sound]
+FlagDevelopment 'Census.FlagDevelopment.Models.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FlagDevelopment.Models.locallyFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FlagDevelopment.Models.development' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FlagDevelopment.Models.samePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+FlagWindowTransport 'Census.FlagDevelopment.Models.extendWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+FlagResidues 'Census.FlagDevelopment.Models.trace_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FlagDevelopment.Models.vertexWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+FlagRepresentatives 'Census.FlagDevelopment.Models.representativeDevelopment' depends on axioms: [propext, Classical.choice, Quot.sound]
+FlagRankTables 'Census.FlagDevelopment.Models.preserves_of_ridges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FlagDevelopment.Models.RankTable.finiteResidue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FlagDevelopment.Models.developmentOfRankTables' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourCapPrimalData 
+FourCapPrimalChecks 'Census.FourCapPrimal.keyCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCapPrimal.faceCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourCapPrimal 'Census.FourCapPrimal.residueSites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCapPrimal.baseCell_eq_residueHull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCapPrimal.everyCell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCapPrimal.distinctCells' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourCapPrimalEndData 
+FourCapPrimalEdges 'Census.FourCapPrimal.allNeighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCapPrimal.seedNeighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourCapBasisRigidity 'Census.FourCap.dot_fixed_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.basis_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidueFanMatrix 'Census.ResidueFan.lifts_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.ResidueFan.enumeratedClosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidueFanTables 'Census.FourCap.CornerTable.transitions_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.CornerTable.descent_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourCapBasisTest 'Census.FourCap.BasisTest.listed' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourCapChamberBisector 'Census.FourCap.mirror_bisector_fix' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourCapPrimalFlags 
+FourCapChamberCover 'Census.FourCap.chamber_in_flags' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourCapChamberVertices 'Census.FourCap.extreme_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.extreme_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.corners_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidueFanCorners 'Census.FourCap.CornerTable.finite_of_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.CornerTable.representative_of_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.CornerTable.cover_of_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidueFanFourCap 'Census.FourCap.residue_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.residue_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.residue_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.residue_nearby' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourCapDevelopment 'Census.FourCap.development' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.discreteChambers' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourCapNeighborKeys 'Census.FourCapPrimal.edge_in_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCapPrimal.neighbor_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourCapNearest 'Census.FourCap.nearestChamber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.nearestCorner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.nearestOriginPassive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.hullTransport' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourCapNearestCells 'Census.FourCap.baseTranslated' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourCapSpans 'Census.FourCap.sphereSpans' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourCapPrimalWeights 
+FourCapPrimalCoverage 'Census.FourCapPrimal.chamber_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCapPrimal.flag_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourCapTiling 'Census.FourCap.star_at_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.fourCapEligible' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourCapNeighbors 'Census.FourCap.edgeNeighbor_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.neighborPermutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ResidueFanOrders 'Census.FourCap.CornerTable.geometric_corner_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourCapFullStabilizer 'Census.FourCap.fullSymmetry_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.fullStabilizer_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.fullOrigin_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.fullOrigin_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourCapPairObstruction 'Census.FourCap.witness_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.witness_family_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourCapInequivalence 'Census.FourCap.inequivalent_waterman' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.distinct_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourCapPrimalEndpoint 'Census.FourCap.physicalEdgeReflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourCapPrimalFlagDefs 
+FourCapPrimalFlagChecks0 
+FourCapPrimalFlagChecks1 
+FourCapPrimalFlagChecks2 
+FourCapPrimalFlagChecks3 
+FourCapPrimalFlagChecks4 
+FourCapPrimalFlagChecks5 
+FourCapPrimalFlagChecks6 
+FourCapPrimalFlagChecks 'Census.FourCapPrimal.imageCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCapPrimal.rankCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourCapPrimalRegister 'Census.FourCapPrimal.label_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCapPrimal.rankCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCapPrimal.geometricMove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCapPrimal.identityRegistered' depends on axioms: [propext]
+FourCapPrimalSignature 'Census.FourCapPrimal.mark_of_motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+FourCapPrimalFlagOrbits 'Census.FourCap.flagEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.flagsAtRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.ambientMarks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.geometricFlagIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.FourCap.physicalState' depends on axioms: [propext, Classical.choice, Quot.sound]
+OppositeBalance 'Census.OppositeBalance.no_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+OppositeWeights 'Census.OppositeBalance.empty_from_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+OppositeLarge 'Census.OppositeBalance.empty14' depends on axioms: [propext, Classical.choice, Quot.sound]
+OppositeMiddle 'Census.OppositeBalance.empty10' depends on axioms: [propext, Classical.choice, Quot.sound]
+OppositeSmall 'Census.OppositeBalance.empty6' depends on axioms: [propext, Classical.choice, Quot.sound]
+OppositeTrivial 'Census.OppositeBalance.empty15' depends on axioms: [propext, Classical.choice, Quot.sound]
+OppositeTables 'Census.OppositeBalance.all_opposite_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+RealizationTransfer 'Census.RealizationTransfer.transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.RealizationTransfer.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+RealizationTransferChambers 'Census.RealizationTransfer.Chambers.realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.RealizationTransfer.Chambers.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+RealizationTransferProjective 'Census.RealizationTransfer.projective_faces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.RealizationTransfer.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean executable validated #[3053, 3744, 3443, 0, 1, 1] endpoint records and #[104, 144, 122, 0, 0, 0] orientation splittings.

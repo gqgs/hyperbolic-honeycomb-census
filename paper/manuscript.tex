@@ -1,0 +1,204 @@
+\pdfoutput=1
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype,graphicx}
+\usepackage[margin=1in]{geometry}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[colorlinks=true,linkcolor=MidnightBlue,citecolor=MidnightBlue,urlcolor=MidnightBlue,pdftitle={A fixed-metric census of vertex-transitive hyperbolic honeycombs}]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\HH}{\mathbb H^3}
+\newcommand{\tightlist}{}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\setlength{\textfloatsep}{14pt plus 2pt minus 3pt}
+\setlength{\intextsep}{12pt plus 2pt minus 2pt}
+\renewcommand{\topfraction}{.90}
+\renewcommand{\textfraction}{.08}
+\renewcommand{\floatpagefraction}{.68}
+\title{A fixed-metric census of vertex-transitive\\ hyperbolic honeycombs}
+\author{Guilherme Souza}
+\date{28 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We classify honeycombs with eight tetrahedra, twenty-four truncated tetrahedra and twenty-four truncated octahedra at a vertex at edge length $\operatorname{arcosh}8$. Six spherical links satisfy the metric and multiplicities. Five extend to vertex-transitive tilings of hyperbolic three-space. We obtain 10,242 classes under all ambient isometries and 10,612 under orientation-preserving isometries. The proof develops geodesic flag tetrahedra and identifies embedded cellulations by finite tables of metric observations. Two enumerations agree representative by representative. A compressed list supplies one witness per class. An external proof checker verifies all 35 finite complements in the second enumeration. A Lean formalization establishes the unrestricted theorem, including the geometric realization, recognition, all finite upper bounds and the two quotient cardinalities.
+\end{abstract}
+\section{The classification problem}
+A honeycomb here is a locally finite cellulation of all of $\HH$ of curvature $-1$ by compact convex geodesic solids. A nonempty intersection of distinct closed cells is a single common face, possibly an edge or vertex. The allowed solids $T,U,V$ are the three uniform metric polyhedra defined in Section~\ref{sec:metric}. An equivalence is an ambient isometry taking cells to cells. No generating group, reflection presentation or vertex frame is prescribed.
+\begin{theorem}
+Suppose all edges satisfy $\cosh\ell=8$, exactly $(8,24,24)$ solids of types $(T,U,V)$ meet each vertex, and the cell-preserving ambient isometries act transitively on vertices. There are exactly $10\,242$ equivalence classes. Precisely $370$ have no orientation-reversing symmetry. Under orientation-preserving ambient equivalence the count is $10\,612$.
+\end{theorem}
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+Link & $|K|$ & Marked systems & Classes & Chiral classes\\
+\midrule
+Waterman & 48 & 1 & 1 & 0\\
+One cap & 6 & 28,440 & 3,053 & 104\\
+Two sharing one axis & 4 & 29,424 & 3,744 & 144\\
+Two opposite & 12 & 0 & 0 & 0\\
+Three & 6 & 32,002 & 3,443 & 122\\
+Four alternating & 24 & 1 & 1 & 0\\
+\midrule
+Total && 89,868 & 10,242 & 370\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here $K$ is the metric link group. Its full subgroup suffices in the two forced cases. The other four rows use every named subgroup.
+
+
+\paragraph{Prior context.}
+Klitzing gives the unrotated case as the hyperbolic $2N\,\mathrm{tut}+N\,\mathrm{toe}+2N\,\mathrm{tet}$ honeycomb. His separate construction page attributes a general argument to M.~Jacquet and describes a collective discussion in late 2025 \cite{klitzing,figure,domains}. Section~\ref{sec:known} identifies that row geometrically. Dress developed finite incidence descriptions of equivariant tilings \cite{dress}. Delgado-Friedrichs gives algorithms on Delaney symbols in arbitrary dimension \cite{delgado}; Zeller, Delgado Friedrichs and Huson enumerate two-dimensional periodic tilings of bounded Dress complexity \cite{tegula}. Our metric tags determine adjacent three-dimensional chamber placements. Martelli develops reflection and Wythoff constructions \cite{martelli}. DeBlois proves Delaunay results for finite and lattice-invariant sets \cite{deblois}; direct development needs no empty-sphere hypothesis. Priority for the census and possible alternative descriptions of individual classes remain open.
+\section{The metric and the six spherical links}\label{sec:metric}
+Use the hyperboloid model with Lorentz form \(+++-\). In the circumcenter frame the three solids have vertices \((\lambda x,\tau)\). Let \(S\) be the four sign triples of product \(+1\). Take \(x\in S\) for the tetrahedron, \(x=2a+b\) with distinct \(a,b\in S\) for the truncated tetrahedron, and the signed permutations of \((0,1,2)\) for the truncated octahedron. The pairs \((\lambda^2,\tau)\) are \((7/4,5/2),(7/4,9/2),(7,6)\). Equal time coordinates make their Klein hulls scaled ordinary Euclidean hulls. The verifier tests every supporting plane through three sites, two-face edge incidence, equal shortest chords, connected boundary cycles and signed-permutation transitivity on vertices and each ordered corner type. Each supporting polygon is convex, cyclic and equilateral, hence regular. Its Euclidean polygon symmetries extend orthogonally about the circumcenter axis and are also hyperbolic symmetries of the face. It checks reflection in each edge bisector preserves the solid and each of its two incident polygons.
+
+For two sites the hyperbolic distance cosine is \(C=1+\lambda^2\|x-y\|^2/2\). Each edge gives 8. At a common neighbor the scalar product of the corresponding radius-three tangent directions is \((64-C)/7\). Thus the only spherical tiles have unordered products \((8,8,8),(8,6,6),(7,6,6)\). Their edges, faces and vertices give 56 triangles, 84 edges and 30 directions in a spherical link by Euler's formula. The integer-coordinate certificate yields seven \textbf{ordered} corner types. An ordered corner consists of three linearly independent directions. It selects a site, an edge, a polygon and a solid, in rank order.
+\paragraph{Explicit representatives.}
+Put $W=\{x\in\mathbb Z^3:x\cdot x=9\}$. For a sign triple $s$, replace vertices with $s\cdot x>3$ by $R_sx=\frac23(s\cdot x)s-x$. This half-turn carries the cap boundary sites to one another. Put $a=(-1,-1,-1)$, $b=(-1,1,1)$, $c=(1,-1,1)$ and $d=(1,1,-1)$. The six representatives use $\varnothing,\{a\},\{a,b\},\{a,b,c\},\{a,-a\},\{a,b,c,d\}$. In each, the triangular faces are the strictly supporting triples of the resulting point set.
+\begin{proposition}Every admissible metric link is isometric to exactly one of these six embedded spheres.\end{proposition}
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.92\linewidth]{six-links.png}
+\caption{Orthographic views of the six exact spherical vertex links, obtained by radial projection of their supporting triangles. Gold, teal and violet mark the three respective cell types. The opposite-cap link is locally admissible but has no global vertex-transitive realization. The class counts include all ambient isometries.}
+\label{fig:links}
+\end{figure}
+The spherical search starts with one explicitly framed \((7,6,6)\) tile. Every eligible link has 24 of these and an isometry can place any one at this seed. Recursively complete a whole cyclic star at a boundary vertex. For successive norm-three directions \(v,a\) of product \(g\), and required products \(v\cdot b=h\), \(a\cdot b=k\), the next direction on the positive side is \[
+ b=\frac{(9h-gk)v+(9k-gh)a+\sqrt{729+2ghk-9(g^2+h^2+k^2)}(v\times a)}{81-g^2}.
+\] Every root used is checked as an exact integer. Each step advances the projected tangent direction through a positive angle strictly below \(\pi\). Splitting the tangent circle at the starting ray and its antipode detects the first full revolution exactly. There are finitely many wedge angles with a positive minimum. A return to the starting ray must return to the actual first neighbor. This enumerates all simple embedded stars without any prior fan histogram.
+
+The sole nonincidence distance pruning follows from the smallest altitude to the opposite great circle of any tile. Its squared sine is the tile Gram determinant divided by \(9(81-g^2)\), for opposite-side product \(g\). Its minimum is \(25/153\). A different nonneighbor lies outside that open radius about a vertex, since all boundary edges of the star lie outside it. Actual neighbors have product at most 8. Consequently a distinct pair with \(d>0\) and \(17d^2>1152\) is impossible. The other tests enforce only the inventory, unique oriented triangle on a directed edge, previously completed stars and Euler's vertex bound. The connected completed patch has every star developed once around its vertex and both sides of every edge. Its map to the round unit sphere is therefore a local isometry from a compact surface. It is a covering and hence one sheet. Exact dot products against an ordered tetrahedral corner separate its embedded vertex positions and incidences.
+
+The search visited 820 states, yielding 35 framed links and six ambient-isometry classes. Sorting by unrotated, one, shared-axis, opposite, three and four caps gives framed multiplicities \(1,8,12,4,8,2\). The named coordinate models enter only after exhaustion, to identify its outputs.
+\section{From a transitive tiling to a marked system}
+Fix a vertex and a frame for its link. Determine its full metric group \(K\leq O(3)\) by mapping a spanning triple to every triple with the same Gram matrix, then checking the entire point set. In these six models the supporting triangles exactly recover the link. Both determinant signs are allowed. Given an eligible cellulation take its full ambient symmetry group \(G\), and write \(H=G_o\leq K\). Restriction is injective since an isometry fixing a point is determined by its differential. Vertex transitivity identifies the global \(G\)-flag orbits with the \(H\)-orbits of the 336 physical flags at \(o\). The local action on ordered flags is free. The subgroup enumeration grows closures by adding a generator outside each known subgroup, starting at the identity. This reaches every named subgroup, including conjugate subgroups separately.
+
+A physical flag \((a,b,c)\) specifies direction \(a\), the polygon spanned by \(a,b\), and the solid containing the three directions. The local changes \(s_1,s_2,s_3\) swap the first two directions, swap the last two, or select the other triangle on the first two. Only the endpoint change \(s_0\) is unknown. Reflect across the hyperbolic perpendicular bisector of an actual edge. This swaps its sites and preserves every incident solid and its incident polygons by the solid calculation. Comparing the reflected source frame with a target site frame yields an orthogonal identification of the \textbf{entire cyclic fan}. To enumerate it prescribe the target edge, the image of one incident second direction, and a determinant sign. Products against this pair and its cross product determine every other direction in the fan. Test all its flags.
+
+Project a physical fan bijection and its inverse to \(H\)-orbits and require a function. Its domain consists of all orbit flags on the source and target edge orbits, even when a nonidentity element of \(H\) fixes a physical edge. Conjugating by \(H\) supplies the identifications at other representatives. Conversely, two lifts taking one physical ordered flag to the same target orbit differ there by an element of \(H\). After that change the ordered basis agrees and the entire fan map agrees. This explains why forgetting the lift loses no neighboring placement. Exact cover by these whole involutions gives \(s_0\) commuting with \(s_2,s_3\) and preserving the ordered solid type. Going around a real \(p\)-gon gives \((s_1s_0)^p=1\). An orbit walk can have a shorter period when flags of that polygon are equivalent. Requiring its \emph{least} period to be \(p\) would incorrectly discard honeycombs.
+
+For the two forced links, fix one physical flag at each of the 30 edge directions and take every possible chart at that edge. Its target belongs to a single full-\(K\) flag orbit. The edge and chosen incident solid flag already fix the physical target flag via the bisector. A target flag determines the whole star up to placement since it is a basis. Therefore each neighbor is uniquely placed without a stabilizer hypothesis. Connectedness forces uniqueness, and the full-\(K\) solution gives existence. All 16 subgroup tests on the opposite link yield zero. This independently excludes vertex-transitive opposite caps. The stronger exclusion for arbitrary all-opposite-cap tilings has a separate whole-face obstruction.
+\section{Developing a marked system in hyperbolic space}
+Here is a direct construction with the actual solids. It avoids an assumption of discrete generators, an embedded developing image, or a Voronoi--Delaunay duality theorem. Subdivide each model solid using the original site, edge midpoint, regular face center and solid circumcenter of each flag. These lie in the relative interiors of the successive faces, so the compact geodesic tetrahedra tile the solid. Their ordered metric type determines their complete rank-labeled shape by the checked symmetry on flags of each ordered type.
+
+For a marked system \(Q\), start with one state and one placed ordered flag tetrahedron in \(\mathbb H^3\). Across its face opposite rank \(i\), change the state by \(s_i\) and place the unique prescribed tetrahedron on the opposite side with its three shared ranks fixed. For \(i=0,1,2\) the common face is congruent by the selected actual solid, including its bisector for \(i=0\). For \(i=3\) the site, midpoint and face center belong to the same regular polygon of the given edge length and order. Take a copy for every reachable pair \textbf{(state, placed ordered tetrahedron)}. Glue only the designated paired faces. Equal placements with different states are provisionally different copies. Reverse steps undo one another. Thus no assumption about a group action on the target has entered the construction.
+
+The following four checks give the full link of each rank vertex of this abstract gluing. They rule out both branching and multiple windings.
+
+\begin{itemize}
+\tightlist
+\item
+  At an original site, changing ranks 1, 2 and 3 traverses exactly the barycentrically divided metric link on the sphere. A physical starting flag fixes the site frame. Every move has the stated physical placement and quotient label, so paths to the same physical flag have the same label. All 336 physical flags are reached and cover its tangent sphere once.
+\item
+  At a solid center, moves 0, 1 and 2 traverse the boundary flag graph of one actual model. A closed walk in that graph is generated by backtracking and boundaries of the dual faces of its barycentrically subdivided boundary sphere. These are \((s_1s_2)^3\) at a simple vertex, \((s_0s_2)^2\) at an edge, and \((s_0s_1)^p\) at a polygon. Each fixes every relevant quotient state. Therefore the same physical flag always receives one label. The moves keep the placed model fixed, by its edge-bisector symmetry and the ordered type. The resulting star is that of its actual center, once.
+\item
+  At an edge midpoint, moves 2 and 3 traverse the complete cyclic fan at one endpoint. The fan fills \(2\pi\) about the edge, as it is the star of one direction on the site's genuine spherical link. The centers of every incident polygon and solid lie in the midpoint bisector plane. In its normal cross-section their sectors fill a disk in order. Reflecting exchanges endpoints and gives the complementary half of the midpoint neighborhood for every sector. The commutations of \(s_0\) with 2 and 3 align the second copy of the fan all the way around. This forms one spherical link at the midpoint.
+\item
+  At a polygon center, moves 0 and 1 traverse the flags of the actual regular \(p\)-gon on one side. The period relation makes the labels consistent around it. On crossing by 3, one neighboring model occupies the opposite side. The commutations with 0 and 1 identify the same entire polygon and the same neighboring solid along its cycle. The two half-neighborhoods give one tangent sphere.
+\end{itemize}
+
+Each abstract vertex is defined by the component under moves fixing its rank, so these checks account for its full star. Rank-preserving face gluings cannot identify different faces of one tetrahedron internally. The finite vertex stars give a locally finite polyhedral realization with the usual Hausdorff gluing topology. On each such star the placement maps a neighborhood of the vertex isometrically onto a hyperbolic ball, and the same finite spherical triangulations describe neighborhoods along the incident simplices. Thus placement gives a connected locally hyperbolic manifold and a local isometry to \(\mathbb H^3\).
+
+For two copies with the same state there is a unique ambient isometry taking their ordered tetrahedra to each other. Unique continuation across each designated face transports every reachable pair and gluing. The inverse transports them back, giving an isometry of the abstract manifold. There are finitely many states and finitely many compact tetrahedra suffice to meet these orbits. This makes the metric complete: on that compact union a finite cover by smaller concentric local balls supplies a uniform positive radius on which a closed smaller ball is compact; transport it to every point of the manifold. Every Cauchy sequence has a tail in one such compact ball. A local isometry from a connected complete Riemannian manifold to \(\mathbb H^3\) is a covering (continue lifts of geodesics by completeness). The target is simply connected, so this covering is an isometry onto all space.
+
+Coarsening the tetrahedra gives the actual convex solids. The polygon, edge and vertex stars describe their full shared faces. Distinct solids have disjoint interiors. Their intersection is convex and a union of common faces, hence a face of each if nonempty. This proves face-to-face coverage. Every site has an incident flag of a fixed state \(q_0\), so the state-preserving action just constructed is vertex-transitive. Its stabilizer is exactly \(H\): every \(h\in H\) aligns two physical flags with the same state and extends by continuation, while an isometry fixing the site and preserving states sends a fixed ordered flag into its \(H\)-orbit, which determines that isometry. The full symmetry group may have a larger stabilizer.
+
+In the resulting locally finite tessellation, a root stabilizer injects into finite \(K\) and the root is isolated among all sites. The full symmetry group is discrete. For a compact set \(C\) with \(gC\cap C\ne\varnothing\), \(go\) lies in a bounded ball containing finitely many sites, with only finitely many \(g\) for each image. This also gives properness. Every point lies in a cell incident to a site, and the star of a representative site is compact, so the transitive action is cocompact.
+\section{Equivalence and orientation}
+Give each state the ordered metric tag of its tetrahedron as its only observation. From a rooted flag read this observation after every word over the four rank changes. Two rooted developments have identical observations on all words \textbf{if and only if} a rank-preserving ambient isometry matches the rooted cellulations. To prove sufficiency match the root ordered tetrahedra. Induct along a word. At each face its three placed rank points, the tag of the next tetrahedron and its prescribed side determine that next placed tetrahedron uniquely. Every flag in either tessellation occurs on some word because the chamber adjacency graph is connected. Applying the inverse proves equality in both directions. Necessity follows because a cellulation isometry preserves all the rank centers. The unique ordered-simplex isometry may have either orientation.
+
+Compute equality on all words by refining states according to their current observation and the observations at their four successors until no class splits. Induction identifies finite-depth observations, and stability gives all depths. Refining first on ranks 1--3 preserves the same final equivalence. Rank signatures lexicographically using only the \emph{set} of distinct signatures and compare the complete sorted transition tables. Equivalent connected systems realize precisely the same rooted languages, so their canonical rankings agree at every pass regardless of state multiplicities. Equality of finite tables also directly matches all observations. This removes the choice of vertex, frame, marked group and presentation. No division by a normalizer or descent to a purported larger subgroup is used here. The number \(m\) of minimal states equals the number of flag orbits under the full symmetry group. By vertex transitivity and freeness on site flags its root stabilizer has order \(336/m\). The output reproduces the full stabilizer distribution reported below, including 10,135 of order one.
+
+An ordered barycentric simplex changes orientation at each rank move. An odd closed walk in the minimized table therefore gives an orientation-reversing symmetry, by rooted-language equivalence; any such symmetry gives an odd closed walk by traversing between a flag and its image. Thus bipartiteness detects absence of a reversing symmetry. As a separate check in physical coordinates, a site-to-neighbor generator is the bisector reflection times a change of frame. Its determinant sign is minus the product of the source and target ordered-corner signs. The marked group is generated by its root stabilizer and one transport per edge, since the site graph is connected. The program checks these generator signs against bipartiteness whenever the marked stabilizer is full, and rejects a chiral classification if \emph{any} marked subgroup supplies a reversing isometry.
+\section{Identifying the known example}\label{sec:known}
+The catalogue identifies the unrotated link as Waterman number 8 in the primitive cubic lattice centered at a lattice site, equivalently number 4 in the face-centered lattice at a deep hole \cite{figure}. Its normalized directions are $W$. The incidence matrix gives the inventory and six edges of valence eight and 24 of valence five at a site \cite{klitzing}. With $o=(0,0,0,1)$ the unit outer facet normals of the dual are $N_v=(v,\sqrt7)/\sqrt2$, $v\in W$. Reflecting $o$ gives $(\sqrt7v,8)$, at the required distance. The Klein inequalities are $p\cdot v\le\sqrt7$. Its ridge angles are $2\pi/3,\pi/2,\pi/3$ according as $v\cdot w=8,7,6$. Folding by coordinate permutations and even sign changes into $p_1\ge p_2\ge|p_3|$ leaves three outer facets represented by $(2,2,1),(3,0,0),(2,2,-1)$ and three walls with spatial normals $(0,-1,-1),(-1,1,0),(0,-1,1)$. Give the outer normals time coordinate $\sqrt7$ and the walls time coordinate zero, then divide by $\sqrt2$. Twice their Gram matrix is circulant with first row $(2,-1,0,-3,0,-1)$. This identifies the chamber and its three active mirrors. Unique continuation identifies the whole catalogue tiling. In the four-cap case 18 edges have valence six and 12 of valence five, distinguishing it from Waterman. The catalogue's gyrated cube--octahedron entry has a different palette \cite{gyrated}. Different chamber presentations need not give different honeycombs.
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=.48\linewidth]{adjacent-poincare.png}\hfill
+\includegraphics[width=.48\linewidth]{adjacent-interior.png}
+\caption{Two views of an adjacent-two-cap witness: an orthographic view of a finite patch in the Poincar\'e ball (left), and a perspective view from a hyperbolic observer within the same honeycomb (right). Edges follow the actual hyperbolic geodesics of the cells; supporting polygonal faces are tinted for visual clarity. The patches contain 1,498 and 6,782 distinct exact cells, respectively. They are finite illustrations of the certified infinite tiling, not fundamental domains or proofs of coverage.}
+\label{fig:global}
+\end{figure}
+\paragraph{Two noncongruent examples with the same link.}
+The one-cap row contains two full-stabilizer witnesses whose endpoint systems differ, as described in the next section. An intrinsic invariant distinguishes them: at each vertex, the first has no incident edges for which a straight geodesic continuation occurs at exactly one end, while the second has six. For consecutive adjacent sites $a,b,c$ on one geodesic the exact test is $\cosh d(a,c)=2\cosh^2\ell-1=127$. As this property is preserved by all ambient isometries, it certifies inequivalence even without the general classification.
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{one-cap-pair.png}
+\caption{Finite Poincar\'e-ball patches of the two full-stabilizer one-cap witnesses. The local spherical vertex link is identical. Gold marks the six asymmetric incident edges in the second witness; ivory marks their actual straight continuations. Each patch has 1,501 exact cells before display-radius pruning.}
+\label{fig:pair}
+\end{figure}
+\section{Finite witnesses and certification}
+A record gives a case ID, a subgroup index and the selected zero-based side-option indices. The case order is one, shared two, three, opposite two, unrotated and four. Sort the direction coordinates and then the indexed flag triples lexicographically. Sort subgroups by decreasing order and then their sorted permutation lists. Choose the least flag in each orbit. Sort distinct side relations as lists of ordered pairs. These conventions recover all transitions. The two full-group one-cap solutions choose respectively
+\[
+\{0,1,4,6,10,11,14,15\},\qquad\{0,2,4,6,9,14,15\}.
+\]
+The full-group four-cap witness chooses $\{0,1,2\}$ and Waterman chooses $\{0,1\}$. The archive contains all 10,242 representatives. The three nonforced positive rows have subgroup counts $(2,24,20,20,20,28354)$, $(4,56,52,152,29160)$ and $(2,22,22,22,22,31912)$. All sixteen opposite-cap counts are zero. The full stabilizer distribution is
+\[
+\begin{array}{c|rrrrrrr}
+|G_o|&1&2&3&4&6&24&48\\ \hline
+\#&10135&90&7&4&4&1&1 .
+\end{array}
+\]
+One shared-axis example occurs in 7,553 marked systems. Removing hexagon closure admits the invalid orbit walk $3,18,6,29,3,18,6$ in the full-group one-cap case. Reversing the state numbering and doubling by a parity sheet leave the class table unchanged.
+The independent solver uses one Boolean variable per whole-fan pairing. Exact cover enforces one option at each orbit flag. Write \(T=s_1s_0\). For triangles, two chosen steps imply the third step back. For squares and hexagons impose symmetry of the half-walk \(T^2\) or \(T^3\). A symmetric endpoint variable is forced by every realized half-walk and has at most one partner per source. A total permutation always has a half-walk from every source, so symmetry gives \(T^p=1\). Conversely every permutation with the required period extends to the clauses by assigning exactly its realized intermediate and halfway walks. Blocking selected geometric options after each model removes every assignment of auxiliaries for precisely that endpoint system.
+
+CaDiCaL exhausted the enumerated projections. MiniSat independently found no model after every directly verified projection had been blocked. Glucose generated refutations of all 35 resulting formulas, accepted by DRAT-trim. In total these formulas have 2,190,709 clauses and the proofs include 2,875,969 logged steps. The first backtracker uses whole-edge and polygon-gap branching, subgroup descent and normalizer orbits to obtain 10,240 representatives for the three nonforced positive links. The independent computation minimizes labeled transition tables and compares the full lists in both directions. The two forced rows add one class each. Each chiral class splits into two under oriented equivalence, giving $10\,242+370=10\,612$. This completes the computer-assisted proof.
+\paragraph{Review boundary.}
+A quick replay validates every archived witness and recovers the class tables and orientation counts. Full replay independently generates the marked systems, compares complete files and checks the 35 refutations \cite{drat}. DRAT certifies the specified formulas after blocking. The scope of those formulas rests on the spherical search and the necessity and development arguments above. In particular a reviewer should test whether a projected self-pairing fixes precisely one developed neighbor modulo $H$, whether the rank-one and rank-two stars exhaust their components without multiple winding, and whether rooted observations detect every ambient equivalence. The formalization accompanying this manuscript establishes the unrestricted classification, not only certification of the supplied register. Human specialist review and a comprehensive historical comparison remain outstanding; no historical-priority claim is made.
+
+\paragraph{Formal verification.}
+The formal development uses Lean 4.24.0 and mathlib at revision
+\nolinkurl{f897ebcf72cd16f89ab4577d0c826cd14afaafc7}.
+The terminal theorem, in namespace \texttt{Census.Geometry}, is:
+
+\[
+\begin{gathered}
+\operatorname{Nonempty}(\operatorname{Quotient}(\texttt{ambient})\simeq\operatorname{Fin}(10242))\\
+\land\operatorname{Nonempty}(\operatorname{Quotient}(\texttt{oriented})\simeq\operatorname{Fin}(10612)).
+\end{gathered}
+\]
+The declaration name is \texttt{fixed\_metric\_census}.
+
+Here the types of both quotients are the set of geometric tilings of
+Section~1, with the indicated ambient congruence relation. No marking,
+vertex-link identifier or realization witness is assumed as input. The
+geometric converse recovers a valid original selector and the corresponding
+development from every eligible tiling. All 35 finite selector counts are
+checked, with total $89\,868$. The finite register realizes the full
+geometric quotient, its signed flag invariant separates the classes, and
+the orientation computation splits precisely 370 of them. The theorem's
+axiom report consists of \texttt{propext}, \texttt{Classical.choice} and
+\texttt{Quot.sound}; there are no unfinished proofs or custom axioms.
+Two terminal compilations using the same checked prerequisites and fresh
+output directories yielded byte-identical proof objects. This does not
+constitute two independent end-to-end builds; the supplied component
+instructions enable replay from the pinned sources and certificates.
+
+\paragraph{Reproducibility.}
+The accompanying ancillary archive contains the exact source release,
+including the 10,242 representatives, the numerical enumeration and
+certificate replay scripts, the Lean development and proof ledger.
+After extracting it, run \texttt{python paper/reproduce.py quick} from the research directory, or use the commands in
+\texttt{research/paper/README.md}. The complete formal replay is described
+in \texttt{research/formal/fixed\_metric\_census.md}.
+The input generators and SAT solvers propose finite data; the Lean kernel
+checks the predicates and certificate deductions used by the theorem.
+
+\paragraph{Acknowledgments and AI disclosure.}
+The author used the AI assistants Solace and Astra in exploring constructions
+and possible counterexamples, developing exact computations and Lean proofs,
+and drafting and revising the manuscript. Their contributions were substantial.
+The author is responsible for reviewing the mathematical arguments, computational
+evidence, citations and final text, and for the submission.
+\begin{thebibliography}{10}\small
+\bibitem{klitzing} R. Klitzing. \href{https://bendwavy.org/klitzing/incmats/2nTut+nToe+2nTet.htm}{Hyperbolic $2N$ tut $+N$ toe $+2N$ tet honeycomb}. Online incidence catalogue.
+\bibitem{figure} R. Klitzing. \href{https://bendwavy.org/klitzing/incmats/do3ox4oq_zh.htm}{Waterman polyhedron number 8 in the primitive cubic lattice}. Vertex-figure entry.
+\bibitem{domains} R. Klitzing. \href{https://bendwavy.org/klitzing/dimensions/coxeter.htm}{Coxeter domains and vertex-figure-first constructions}. Online exposition and tables.
+\bibitem{gyrated} R. Klitzing. \href{https://bendwavy.org/klitzing/incmats/nOct+nSirco+4nCube-gyro.htm}{Gyrated honeycomb of octahedra, small rhombicuboctahedra and cubes}. Online incidence entry. Four catalogue pages consulted 27 November 2026.
+\bibitem{dress} A. W. M. Dress. \href{https://www.mat.univie.ac.at/~slc/opapers/s10dress.html}{Regular polytopes and equivariant tessellations from a combinatorial point of view}. S\'em. Lothar. Combin. B10b (1984). Published in LNM 1172 (1985), 56--72.
+\bibitem{delgado} O. Delgado-Friedrichs. \href{https://doi.org/10.1016/S0304-3975(02)00500-5}{Data structures and algorithms for tilings I}. Theoret. Comput. Sci. 303 (2003), 431--445.
+\bibitem{tegula} R. Zeller, O. Delgado Friedrichs and D. H. Huson. \href{https://arxiv.org/abs/2007.10625}{Tegula: exploring a galaxy of two-dimensional periodic tilings}. arXiv:2007.10625 (2020).
+\bibitem{martelli} B. Martelli. \href{https://arxiv.org/abs/2601.07552v3}{An introduction to Coxeter polyhedra}. arXiv:2601.07552v3 (2026).
+\bibitem{deblois} J. DeBlois. \href{https://arxiv.org/abs/1308.4899v3}{The Delaunay tessellation in hyperbolic space}. arXiv:1308.4899v3 (2016).
+\bibitem{drat} N. Wetzler, M. J. H. Heule and W. A. Hunt Jr. \href{https://github.com/marijnheule/drat-trim}{DRAT-trim: efficient checking and trimming using expressive clausal proofs}. SAT 2014. Software revision \texttt{2e3b2dc}.
+\end{thebibliography}\end{document}
