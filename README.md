@@ -38,6 +38,10 @@ For the independent full enumeration and external proof checker, see the [reprod
 
 This is a research preprint, not a peer-reviewed journal article. Historical priority and independent specialist review remain open. The paper acknowledges the substantial contributions of AI assistants Solace and Astra.
 
+## License
+
+Original software, including the Lean proofs and reproduction scripts, is licensed under [Apache-2.0](LICENSE-APACHE-2.0). Original research content, including the paper, figures, documentation and compiled census data, is licensed under [CC BY 4.0](LICENSE-CC-BY-4.0). See [LICENSE](LICENSE) for the full scope and third-party exclusions.
+
 ## Citation
 
 Souza, Guilherme. *A fixed-metric census of vertex-transitive hyperbolic honeycombs.* Research preprint, 2026. [Version v1.0.1](https://github.com/gqgs/hyperbolic-honeycomb-census/tree/v1.0.1).
