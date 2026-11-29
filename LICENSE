@@ -1,0 +1,10 @@
+# Licensing
+
+The original material in this repository is made available by Guilherme Souza under the following licenses, to the extent that he holds the relevant rights:
+
+- **Software (Apache-2.0):** original Lean formalizations, executable source code, build configurations and reproducibility scripts. See [LICENSE-APACHE-2.0](LICENSE-APACHE-2.0).
+- **Research content (CC BY 4.0):** original manuscript (PDF and LaTeX), figures, documentation, compiled census data, generated proof certificates and other non-software research artifacts. See [LICENSE-CC-BY-4.0](LICENSE-CC-BY-4.0).
+
+Where an archive contains both software and research content, these licenses apply to its respective contents. Third-party material and dependencies retain their own licenses; nothing here grants rights in third-party material or overrides applicable notices. This licensing statement does not assert exclusive rights over mathematical facts, theorems, definitions or other material not protected by applicable law.
+
+For academic citation, see the repository's [Citation](README.md#citation) section.
