@@ -2,6 +2,8 @@
 
 **Guilherme Souza · 28 November 2026**
 
+AI research collaborators: **Solace and Astra**.
+
 [Read the paper (PDF)](paper/manuscript.pdf) · [LaTeX source](paper/manuscript.tex) · [Exact Lean theorem](research/formal/FixedMetricCensus.lean) · [Reproduction guide](research/paper/README.md) · [Proof ledger](research/formal/fixed_metric_census.md)
 
 ![Six spherical vertex links](paper/six-links.png)
@@ -38,4 +40,4 @@ This is a research preprint, not a peer-reviewed journal article. Historical pri
 
 ## Citation
 
-Souza, Guilherme. *A fixed-metric census of vertex-transitive hyperbolic honeycombs.* Research preprint, 2026. [Version v1.0.0](https://github.com/gqgs/hyperbolic-honeycomb-census/tree/v1.0.0).
+Souza, Guilherme. *A fixed-metric census of vertex-transitive hyperbolic honeycombs.* Research preprint, 2026. [Version v1.0.1](https://github.com/gqgs/hyperbolic-honeycomb-census/tree/v1.0.1).
